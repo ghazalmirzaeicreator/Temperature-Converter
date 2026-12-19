@@ -29,4 +29,4 @@ Formats the converted temperature into a display string (e.g., "77 F" or "20 C")
 
 1. Clone the repository:
    `bash
-   git clone https://github.com/ghazalmirzaeicreator/temperature-converter
+   git clone https://github.com/ghazalmirzaeicreator/temperature-converter.git
